@@ -16,8 +16,8 @@
 \renewcommand{\familydefault}{\sfdefault}
 
 \usepackage[
-  top=0.35in,
-  bottom=0.35in,
+  top=0.30in,
+  bottom=0.30in,
   left=0.5in,
   right=0.5in
 ]{geometry}
@@ -43,8 +43,8 @@
   {}
   {0em}
   {}
-  [\vspace{4pt}{\color{accent}\titlerule[0.8pt]}]
-\titlespacing*{\section}{0pt}{5pt}{3pt}
+  [\vspace{3pt}{\color{accent}\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{4pt}{2pt}
 
 % Entry helpers
 \newcommand{\resumeSubheading}[4]{%
@@ -71,7 +71,7 @@
 % ---------- HEADER ----------
 \begin{center}
   {\fontsize{24}{28}\selectfont\bfseries\color{accent} SHASHANK VA}\\[2pt]
-  {Full-Stack Developer \textbar\ B.E. CSE (Data Science)}\\[4pt]
+  {B.E. CSE (Data Science)}\\[4pt]
   \small
   Phone: +91\,7022742719 \quad | \quad
   Email: \resumelink{mailto:shashankva05@gmail.com}{shashankva05@gmail.com}\\[2pt]
@@ -88,8 +88,9 @@
   {Paytm}{Nov 2026 -- Present}
   {Onboarding Intern, Pi Commerce}{}
 \begin{itemize}[leftmargin=*, nosep, topsep=1pt, itemsep=0pt]
-  \resumeItem{Partnered with SMEs on Paytm Pi Commerce to launch Meta campaigns on Facebook, Instagram, and WhatsApp Business.}
-  \resumeItem{Conducted outreach calls and onboarded merchants through campaign setup until the first advertisement went live.}
+  \resumeItem{Worked with SMEs to onboard merchants onto Paytm Pi Commerce, supporting their journey from initial outreach to campaign activation.}
+  \resumeItem{Coordinated campaign setup across Facebook, Instagram and WhatsApp Business, helping merchants take their first campaigns live.}
+  \resumeItem{Gained firsthand exposure to merchant onboarding challenges, activation workflows and the operational aspects of product adoption.}
 \end{itemize}
 
 \resumeSubheading
@@ -123,14 +124,17 @@
 
 \resumeProject{EventX}{Python, FastAPI, GitHub Actions, Telegram}
 \begin{itemize}[leftmargin=*, nosep, topsep=1pt, itemsep=0pt]
-  \resumeItem{Created a Telegram notification service for Bengaluru covering HackathonX (Unstop, Devfolio, Devpost, Luma) and SportX (Meetup, AllEvents, Eventbrite) so subscribers receive new hackathon and sports listings that match Bangalore location rules.}
-  \resumeItem{Implemented httpx scrapers, SQLite deduplication, 48 hour and 24 hour deadline reminders, FastAPI webhooks, Vercel Blob subscriber storage, and GitHub Actions cron scans serving 40+ active users. \resumelink{https://github.com/Shashank-V-A/EventX}{GitHub} | \resumelink{https://t.me/EventXva05Bot}{HackathonX} | \resumelink{https://t.me/Sportx_va_bot}{SportX}}
+  \resumeItem{Built a Bengaluru focused event discovery platform addressing the difficulty of finding relevant hackathons and sports events across fragmented platforms.}
+  \resumeItem{Developed automated discovery, deduplication and deadline notifications to help users find relevant opportunities without manually checking multiple websites.}
+  \resumeItem{Grew the platform to serve 40+ active users through Telegram notifications and automated event discovery pipelines. \resumelink{https://github.com/Shashank-V-A/EventX}{GitHub} | \resumelink{https://t.me/EventXva05Bot}{HackathonX} | \resumelink{https://t.me/Sportx_va_bot}{SportX}}
 \end{itemize}
 
 \resumeProject{BrightWords}{React, Node.js, Groq, Redis}
 \begin{itemize}[leftmargin=*, nosep, topsep=1pt, itemsep=0pt]
-  \resumeItem{Delivered an accessible education app for children featuring Indian Sign Language (ISL) translation, a Groq tutor, voice navigation, PDF read aloud, plus phonics, spelling, memory, story, and writing activities in parent and learner modes.}
-  \resumeItem{Engineered a Learning Companion agent that schedules practice from verified exercise outcomes, adjusts difficulty, and applies guardian limits in Redis, using Google OAuth and HTTP only cookies on Vercel. \resumelink{https://github.com/karthik1codes/brightwords}{GitHub} | \resumelink{https://brightwords-two.vercel.app/}{Demo}}
+  \resumeItem{Identified an accessibility gap in digital learning and co built a learning platform designed to make educational experiences more inclusive for children with diverse learning needs.}
+  \resumeItem{Designed and developed a Learning Companion agent that analyses verified exercise outcomes, plans personalised learning sessions and adapts difficulty based on learner performance.}
+  \resumeItem{Introduced a hybrid autonomy model that gives learners control over learning sessions while enforcing guardian defined boundaries.}
+  \resumeItem{Built the platform using React, Node.js, Groq and Redis, integrating accessible learning activities and persistent learner progress. \resumelink{https://github.com/karthik1codes/brightwords}{GitHub} | \resumelink{https://brightwords-two.vercel.app/}{Demo}}
 \end{itemize}
 
 \resumeProject{PrizeVault}{Next.js, TypeScript, Stellar, Soroban}
