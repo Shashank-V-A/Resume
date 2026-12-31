@@ -1,6 +1,6 @@
 % Professional resume — compile with: xelatex resume.tex
 
-\documentclass[9pt,letterpaper]{article}
+\documentclass[9pt,letterpaper]{extarticle}
 
 \usepackage{ifxetex}
 \ifxetex
@@ -44,7 +44,7 @@
   {0em}
   {}
   [\vspace{4pt}{\color{accent}\titlerule[0.8pt]}]
-\titlespacing*{\section}{0pt}{6pt}{4pt}
+\titlespacing*{\section}{0pt}{5pt}{3pt}
 
 % Entry helpers
 \newcommand{\resumeSubheading}[4]{%
@@ -85,21 +85,29 @@
 \section{Experience}
 
 \resumeSubheading
+  {Paytm}{Nov 2026 -- Present}
+  {Onboarding Intern, Pi Commerce}{}
+\begin{itemize}[leftmargin=*, nosep, topsep=1pt, itemsep=0pt]
+  \resumeItem{Partnered with SMEs on Paytm Pi Commerce to launch Meta campaigns on Facebook, Instagram, and WhatsApp Business.}
+  \resumeItem{Conducted outreach calls and onboarded merchants through campaign setup until the first advertisement went live.}
+\end{itemize}
+
+\resumeSubheading
   {Startup Haven}{Jan 2026 -- Jun 2026}
   {Software Engineer Intern}{}
 \begin{itemize}[leftmargin=*, nosep, topsep=1pt, itemsep=0pt]
-  \resumeItem{Developed a full-stack comparison platform for quick-commerce and e-commerce apps to compare prices, offers, and delivery options across vendors.}
-  \resumeItem{Built scalable web scraping pipelines to ingest and normalize multi-source product and pricing data for reliable downstream comparisons.}
-  \resumeItem{Designed responsive user interfaces that present standardized comparison results and improve decision-making for end users.}
+  \resumeItem{Developed a full stack marketplace tool for quick commerce and ecommerce apps covering prices, offers, and delivery options across vendors.}
+  \resumeItem{Automated scraping pipelines to ingest and normalize product data from multiple sources.}
+  \resumeItem{Shipped responsive interfaces that present aligned results and support faster purchase decisions.}
 \end{itemize}
 
 \resumeSubheading
   {HAL -- RWR\&DC Department, AFCS Group}{Jul 2025 -- Aug 2025}
   {Intern}{}
 \begin{itemize}[leftmargin=*, nosep, topsep=1pt, itemsep=0pt]
-  \resumeItem{Supported automation initiatives for flight data record workflows, reducing manual processing steps in reporting pipelines.}
-  \resumeItem{Assisted in preparation and validation of flight test reports for the AFCS Group using structured documentation templates.}
-  \resumeItem{Organized datasets and improved consistency of technical reports delivered to internal stakeholders.}
+  \resumeItem{Supported automation for flight data record workflows, cutting manual steps in reporting pipelines.}
+  \resumeItem{Assisted in preparing and validating AFCS Group flight test documents using structured templates.}
+  \resumeItem{Organized datasets and improved consistency of technical reports for internal stakeholders.}
 \end{itemize}
 
 % ---------- TECHNICAL SKILLS ----------
@@ -107,7 +115,7 @@
 \vspace{1pt}
 \skillLine{Languages:}{Python, JavaScript, TypeScript, HTML, CSS, SQL}
 \skillLine{Frontend:}{React, Tailwind CSS}
-\skillLine{Backend \& Data:}{Node.js, REST APIs, PostgreSQL, Neo4j, Supabase}
+\skillLine{Backend \& Data:}{Node.js, REST APIs, PostgreSQL, Redis, Groq, Neo4j, Supabase}
 \skillLine{Blockchain \& Tools:}{Stellar, Soroban, Vercel, AWS, Google Cloud, GitHub Actions, Git, Telegram Bot API, Web Scraping, Tableau, Power BI}
 
 % ---------- PROJECTS ----------
@@ -115,20 +123,20 @@
 
 \resumeProject{EventX}{Python, FastAPI, GitHub Actions, Telegram}
 \begin{itemize}[leftmargin=*, nosep, topsep=1pt, itemsep=0pt]
-  \resumeItem{Bengaluru-focused Telegram alert system with two bots---HackathonX (Unstop, Devfolio, Devpost, Luma, and more) and SportX (Meetup, AllEvents, Eventbrite)---that notify subscribers when new hackathons or sports listings match Bangalore-first rules.}
-  \resumeItem{Built httpx scrapers, SQLite deduplication, 48h/24h deadline reminders, FastAPI webhooks on Vercel with Vercel Blob subscribers, and GitHub Actions cron scans; 40+ active users across both bots. \resumelink{https://github.com/Shashank-V-A/EventX}{GitHub} | \resumelink{https://t.me/EventXva05Bot}{HackathonX} | \resumelink{https://t.me/Sportx_va_bot}{SportX}}
+  \resumeItem{Created a Telegram notification service for Bengaluru covering HackathonX (Unstop, Devfolio, Devpost, Luma) and SportX (Meetup, AllEvents, Eventbrite) so subscribers receive new hackathon and sports listings that match Bangalore location rules.}
+  \resumeItem{Implemented httpx scrapers, SQLite deduplication, 48 hour and 24 hour deadline reminders, FastAPI webhooks, Vercel Blob subscriber storage, and GitHub Actions cron scans serving 40+ active users. \resumelink{https://github.com/Shashank-V-A/EventX}{GitHub} | \resumelink{https://t.me/EventXva05Bot}{HackathonX} | \resumelink{https://t.me/Sportx_va_bot}{SportX}}
+\end{itemize}
+
+\resumeProject{BrightWords}{React, Node.js, Groq, Redis}
+\begin{itemize}[leftmargin=*, nosep, topsep=1pt, itemsep=0pt]
+  \resumeItem{Delivered an accessible education app for children featuring Indian Sign Language (ISL) translation, a Groq tutor, voice navigation, PDF read aloud, plus phonics, spelling, memory, story, and writing activities in parent and learner modes.}
+  \resumeItem{Engineered a Learning Companion agent that schedules practice from verified exercise outcomes, adjusts difficulty, and applies guardian limits in Redis, using Google OAuth and HTTP only cookies on Vercel. \resumelink{https://github.com/karthik1codes/brightwords}{GitHub} | \resumelink{https://brightwords-two.vercel.app/}{Demo}}
 \end{itemize}
 
 \resumeProject{PrizeVault}{Next.js, TypeScript, Stellar, Soroban}
 \begin{itemize}[leftmargin=*, nosep, topsep=1pt, itemsep=0pt]
-  \resumeItem{Blockchain-native hackathon prize escrow on Stellar that holds sponsor funds in shared on-chain escrow until both sponsor and organizer approve payouts---neither party can move money alone.}
-  \resumeItem{Built dual-approval Soroban release flow (propose $\rightarrow$ approve $\rightarrow$ execute) with a Next.js organizer/sponsor/participant UI and TypeScript escrow APIs for Web2 and Web3 events. Team project. \resumelink{https://github.com/karthik1codes/prizevault}{GitHub} | \resumelink{https://prizevault.vercel.app/}{Demo}}
-\end{itemize}
-
-\resumeProject{Veritas AI}{React, TypeScript, Express, Prisma, Neo4j}
-\begin{itemize}[leftmargin=*, nosep, topsep=1pt, itemsep=0pt]
-  \resumeItem{AI credibility investigation platform that turns news, social forwards, YouTube transcripts, PDFs, and images into structured dossiers with trust scores, claim breakdowns, bias signals, and evidence context.}
-  \resumeItem{Built Mesh API analysis pipeline with web search enrichment, case-file archive, Neo4j knowledge graph, PDF/Markdown export, and Google OAuth on Vercel. \resumelink{https://github.com/Shashank-V-A/Veritas-AI}{GitHub} | \resumelink{https://veritas-ai-shashank.vercel.app/}{Demo}}
+  \resumeItem{Designed a Stellar prize vault that locks prize money until the sponsor and organizer both authorize release, so neither party can transfer funds alone.}
+  \resumeItem{Programmed a Soroban contract flow to propose, approve, then execute payouts, with a Next.js dashboard for organizers, sponsors, and participants and TypeScript APIs for Web2 and Web3 events. \resumelink{https://github.com/karthik1codes/prizevault}{GitHub} | \resumelink{https://prizevault.vercel.app/}{Demo}}
 \end{itemize}
 
 % ---------- EDUCATION ----------
@@ -145,9 +153,9 @@
 \section{Achievements}
 \small Certificate proofs: \resumelink{http://shashankva.me/}{Portfolio certificate archive}\normalsize
 \begin{itemize}[leftmargin=*, nosep, topsep=1pt, itemsep=0pt]
-  \resumeItem{\textbf{HackSpark Hackathon} (DSATM) -- Winner, Nov 2025; built and demoed full-stack solution under 24-hour deadline}
-  \resumeItem{\textbf{Growth Hackathon} (Residency BLR) -- Winner, Dec 2025; shipped prototype with pitch and live demo}
-  \resumeItem{\textbf{Express Launchpad Hackathon} (Nexla Inc) -- Winner, Jan 2026; delivered API and data-pipeline integration project}
+  \resumeItem{\textbf{HackSpark Hackathon} (DSATM), Winner, Nov 2025: built and demoed a complete software solution under a 24 hour deadline}
+  \resumeItem{\textbf{Growth Hackathon} (Residency BLR), Winner, Dec 2025: shipped a prototype with a pitch and live demo}
+  \resumeItem{\textbf{Express Launchpad Hackathon} (Nexla Inc), Winner, Jan 2026: delivered an API and data pipeline integration}
 \end{itemize}
 
 \end{document}
